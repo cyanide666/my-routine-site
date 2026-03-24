@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Daily Routine — Live Scheduler</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <div class="header-left">
+          <h1>Daily Routine</h1>
+          <p class="subtitle">Live scheduler — what to do now</p>
+        </div>
+        <div class="header-right">
+          <div id="now" class="now">--:--:--</div>
+          <button id="theme-toggle" class="btn-toggle" title="Toggle theme">🌗</button>
+        </div>
+      </header>
+
+      <section class="panels">
+        <div class="panel current">
+          <h2>Now</h2>
+          <div id="current-title" class="title">—</div>
+          <div id="current-timeleft" class="timeleft">—</div>
+          <div class="progress-wrap"><div id="progress" class="progress"></div></div>
+        </div>
+
+        <div class="panel next">
+          <h2>Next</h2>
+          <div id="next-title" class="title">—</div>
+          <div id="next-start" class="time">—</div>
+        </div>
+      </section>
+
+      <section class="today-schedule">
+        <h3 id="day-name">Today</h3>
+        <ul id="schedule-list" class="schedule-list"></ul>
+      </section>
+
+      <footer>
+        <small>Open this file in your browser. Auto-updates every second.</small>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
